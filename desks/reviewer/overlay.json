@@ -1,0 +1,10 @@
+{
+  "role": "reviewer",
+  "tier": "verification",
+  "recommended_model_tier": "cross-provider-reasoning",
+  "can_merge_main": false,
+  "can_edit_rules": false,
+  "required_topics": ["rules/review.md"],
+  "max_lines": 60,
+  "max_bytes": 5120
+}

@@ -1,0 +1,10 @@
+{
+  "role": "worker",
+  "tier": "builder",
+  "recommended_model_tier": "fast-coding",
+  "can_merge_main": false,
+  "can_edit_rules": false,
+  "required_topics": [],
+  "max_lines": 25,
+  "max_bytes": 2560
+}
